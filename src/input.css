@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme {
+  --spacing-myContainer: 1440px; 
+}

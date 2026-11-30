@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mern-Development-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./src/all.min.css">
+  <link rel="stylesheet" href="./src/input.css">
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body>
+  <!--Header Part Start  -->
+  <div class="bg-[#243049] py-9.75">
+    <div class="max-w-myContainer mx-auto">
+      <div class="flex items-center justify-between">
+        <div class="w-[20%]">
+          <img src="assets/logo.png">
+        </div>
+        <div class="w-60%">
+          <ul class="flex items-center text-[#94A3B8] font-inter font-medium text-[15px] gap-x-10">
+            <li><a href="#" class="hover:text-white transation duration-400">Skill</a></li>
+            <li><a href="#" class="hover:text-white transation duration-400">Home</a></li>
+            <li><a href="#" class="hover:text-white transation duration-400">About</a></li>
+            <li><a href="#" class="hover:text-white transation duration-400">Projects</a></li>
+            <li><a href="#" class="hover:text-white transation duration-400">Experiance</a></li>
+            <li><a href="#" class="hover:text-white transation duration-400">Contact</a></li>
+          </ul>
+        </div>
+        <div class="20%">
+          <a class="py-3.5 px-6 bg-[#1A2235] font-inter font-bold text-[14px] text-[#F1F5F9] rounded-[10px] border-2 border-[#243049] hover:bg-[#22C55E] hover:border-[#060f22] hover:border-2 hover:text-white transition duration-400"
+            href="#">Download CV <i class="fa-solid fa-arrow-right-long"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Header Part End -->
+
+  <!-- Bannar Part Start -->
+  <div class="bg-[#0A0F1C] py-27.5 gap-x-16">
+    <div class="max-w-myContainer mx-auto">
+      <div class="flex items-center justify-between">
+        <!-- left side start -->
+        <div class="py-27.5">
+          <img src="assets/Badge.png" alt="Badge">
+
+          <h1 class="text-[#F1F5F9] font-space Grotesk font-bold text-[68px] leading-[108%] tracking[-3%] pt-7"> Hi, I'm
+            Al-Amin.<br> I build full-stack<br> <span class="text-[#22C55E]">MERN</span> web
+            apps.</h1>
+          <p class="text-[#94A3B8] font-inter font-regular text-[19px] leading-[165%] pt-7">Full-Stack Developer
+            crafting fast, scalable and beautiful products<br> with MongoDB, Express.js, React & Node.js — from
+            pixel-perfect<br> UI to secure REST/GraphQL APIs and cloud deployment.</p>
+
+        </div>
+
+        <!-- left side end -->
+
+        <!-- right side start -->
+        <div class="py-50.75 pl-30">
+          <img src="assets/Hero Visual (1).png" alt="bannar">
+        </div>
+
+        <!-- right side end -->
+      </div>
+      <!-- button start -->
+      <div class="flex gap-x-4 pb-7.5">
+        <a
+          class="py-3.5 pl-6 pr-12 font-inter font-semi bold bg- text-[15px] bg-[#22C55E] text-[#05130A] rounded-[10px] ">View
+          My Work <i class="fa-solid fa-arrow-right-long"></i></a>
+        <a class="py-3.5 px-6 bg-[#1A2235] border-2 border-[#243049] text-[#F1F5F9] rounded-[10px]">Let's Talk</a>
+      </div>
+      <!-- button end -->
+      <div class="flex items-center gap-x-3.5">
+        <span class="text-[#94A3B8] font-inter font-regular text-[14px] ">Find me on</span>
+        <!-- icon start -->
+        <div class="py-2.75 px-2.75 bg-[#1A2235] text-[#F1F5F9] border-2 border-[#243049] rounded-[10px]">
+          <i class="fa-brands fa-github"></i>
+        </div>
+        <div class="py-2.75 px-2.75 bg-[#1A2235] text-[#F1F5F9] border-2 border-[#243049] rounded-[10px]">
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <div class="py-2.75 px-2.75 bg-[#1A2235] text-[#F1F5F9] border-2 border-[#243049] rounded-[10px]">
+          <i class="fa-solid fa-xmark"></i>
+        </div>
+        <div class="py-2.75 px-2.75 bg-[#1A2235] text-[#F1F5F9] border-2 border-[#243049] rounded-[10px]">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <!-- icon end -->
+      </div>
+    </div>
+  </div>
+  <!-- Bannar Part End -->
+
+  <!-- Stat Part Start -->
+  <div class="bg-[#0A0F1C] px-30">
+    <div class="max-w-myContainer mx-auto">
+      <div class="flex items-center gap-6">
+        <!-- Stat one -->
+        <div class="py-7 pl-7 pr-27.25 bg-[#111827] border-2 border-[#243049] rounded-[20px]">
+          <a class="font-space grotesk font-bold text-[#F1F5F9] text-[44px] tracking-[-2%]">3<i
+              class="fa-solid fa-plus text-[#22C55E]"></i>
+          </a>
+          <h6 class="text-[#94A3B8] pt-1.5">Years of experience</h6>
+        </div>
+
+        <!-- Stat two -->
+
+        <div class="py-7 pl-7 pr-30.75 bg-[#111827] border-2 border-[#243049] rounded-[20px]">
+          <a class="font-space grotesk font-bold text-[#F1F5F9] text-[44px] tracking-[-2%]">40<i
+              class="fa-solid fa-plus text-[#22C55E]"></i>
+          </a>
+          <h6 class="text-[#94A3B8] pt-1.5">Projects delivered</h6>
+        </div>
+        <!-- Stat three -->
+        <div class="py-7 pl-7 pr-38.5 bg-[#111827] border-2 border-[#243049] rounded-[20px]">
+          <a class="font-space grotesk font-bold text-[#F1F5F9] text-[44px] tracking-[-2%]">25<i
+              class="fa-solid fa-plus text-[#22C55E]"></i>
+          </a>
+          <h6 class="text-[#94A3B8] pt-1.5">Happy clients</h6>
+        </div>
+        <!-- Stat four -->
+        <div class="py-7 pl-7 pr-27.25 bg-[#111827] border-2 border-[#243049] rounded-[20px]">
+          <a class="font-space grotesk font-bold text-[#F1F5F9] text-[44px] tracking-[-2%]">15<i
+              class="fa-solid fa-plus text-[#22C55E]"></i>
+          </a>
+          <h6 class="text-[#94A3B8] pt-1.5">Technologies mastered</h6>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- Stat Part End -->
+
+  <!--About Part Start  -->
+  <div class="bg-[#0A0F1C] pt-35">
+    <div class="max-w-myContainer mx-auto">
+      <div class="flex items-center gap-20">
+        <!-- left side start -->
+        <div class="pt-38.25 pb-33.25 pl-30">
+          <img src="assets/Photo.png" alt="Photo">
+        </div>
+        <!-- left side end -->
+
+        <!--right side start  -->
+        <div class="pt-35 pr-30 pb-30">
+          <h6 class="text-[#22C55E] font-JetBrains Monom font-medium text-[14px] tracking-[4%] pb-3.5">// about me</h6>
+          <h3 class="font-space grotesk font-bold text-[48px] leading-[115%] tracking-[-2%] text-[#F1F5F9] pb-7">Turning
+            ideas into<br>
+            production-ready products</h3>
+          <p class="font-inter font-regular text-[17px] leading-[170%] text-[#94A3B8] pb-7">I'm a full-stack JavaScript
+            developer who loves building end-to-end web<br> applications. From designing MongoDB schemas and
+            secure Express APIs to crafting<br> responsive React interfaces, I own the whole journey — and I care deeply
+            about<br>
+            performance, accessibility and clean, maintainable code</p>
+          <ul class="pb-7">
+            <li><a class="font-inter font-medium text-[16px] text-[#F1F5F9] pb-3.75"><i
+                  class="fa-solid fa-check text-[#22C55E] mr-3"></i>Building scalable REST & GraphQL APIs with Node.js +
+                Express</a></li>
+            <li><a class="font-inter font-medium text-[16px] text-[#F1F5F9] pb-3.75"><i
+                  class="fa-solid fa-check text-[#22C55E] mr-3"></i>Pixel-perfect, responsive UIs with React, Next.js &
+                Tailwind</a>
+            </li>
+            <li><a class="font-inter font-medium text-[16px] text-[#F1F5F9] pb-3.75"><i
+                  class="fa-solid fa-check text-[#22C55E] mr-3"></i>JWT / OAuth authentication, role-based access &
+                security best practices</a>
+            </li>
+            <li><a class="font-inter font-medium text-[16px] text-[#F1F5F9] pb-3.75"><i
+                  class="fa-solid fa-check text-[#22C55E] mr-3"></i>CI/CD, Docker and cloud deployment on AWS &
+                Vercel</a>
+            </li>
+          </ul>
+          <div>
+            <a class="py-3.5 pl-6 pr-12 bg-[#22C55E] text-[#05130A] font-inter font-semi bold text-[15px]  ">Download
+              Resume <i class="fa-solid fa-arrow-right-long text-[#05130A] rounded-[10px] py-7"></i></a>
+          </div>
+        </div>
+        <!--right side end  -->
+      </div>
+    </div>
+  </div>
+  <!-- About Part Start -->
+
+  <!-- Tech Stack Part Start -->
+  <div class="bg-[#0A0F1C] pt-25">
+    <div class="max-w-myContainer mx-auto">
+      <!-- heading start -->
+      <div class="">
+        <h6 class="text-[#22C55E] font-jetbrains mono font-medium text-[14px] tracking-[4%] pb-3.5">// tech stack</h6>
+        <h3 class="font-space grotesk font-bold text-[48px] leading-[115%] tracking-[-2%] text-[#F1F5F9] pb-3.5">Tools I
+          use to ship</h3>
+        <p class="font-inter font-regular text-[18px] leading-[160%] text-[#94A3B8]">A modern JavaScript stack, end to
+          end — from the database to the<br> browser.</p>
+      </div>
+      <!-- heading end -->
+
+      <!-- grid start -->
+      <div class="flex items-center gap-x-6">
+        <!-- Fronted -->
+        <div class="pt-14 pr-6">
+          <img src="assets/Frontend.png" alt="Fronted">
+        </div>
+        <!--backend  -->
+        <div class="pt-14">
+          <img src="assets/Backend.png" alt="Backend">
+        </div>
+      </div>
+      <!-- 2nd flex -->
+      <div class="flex items-center gap-x-6">
+        <!-- database -->
+        <div class="pt-6 pr-6">
+          <img src="assets/Database.png" alt="database">
+        </div>
+        <!-- Devops -->
+        <div class="pt-6">
+          <img src="assets/DevOps & Tools.png">
+        </div>
+      </div>
+      <!-- grid end -->
+    </div>
+  </div>
+  <!-- Tech Stack Part End -->
+
+  <!-- Project Part Start -->
+  <div class="bg-[#0A0F1C] py-30">
+    <div class="max-w-myContainer mx-auto">
+      <!-- project heading start -->
+      <div class="">
+        <!-- left -->
+        <h6 class="text-[#22C55E] font-jetbrain mono font-medium text-[14px] pb-3.5">// featured work</h6>
+        <h2 class="font-space grotesk font-bold text-[48px] leading-[115%] tracking-[-2%] text-[#F1F5F9] pb-3.5">
+          Selected projects</h2>
+        <div class="flex items-center justify-between pr-88 pb-14">
+          <p class="font-inter font-regular text-[18px] leading-[160%] text-[#94A3B8] inline pb-[]">Real-world MERN
+            applications — designed, built and deployed end to end.</p>
+          <!-- right -->
+          <a
+            class="py-3.5 pl-6 pr-12 bg-[#1A2235] font-inter font-semi bold text-[15px] text-[#F1F5F9] border-[#1A2235] border-2 rounded-[10px]">View
+            all on GitHub<i class="fa-solid fa-arrow-right-long text-[#F1F5F9] mr-2"></i></a>
+        </div>
+
+      </div>
+      <!-- project heading end -->
+
+      <div class="flex items-center pb-8">
+        <!-- thumbnail 1-->
+        <div class="mr-8">
+          <img src="assets/Thumbnail1.png" alt="Thumbnail1">
+          <!-- body1 -->
+          <div class="flex items-center justify-between">
+            <div class="">
+              <h3 class="font-space grotesk font-bold text-[22px] text-[#F1F5F9]">ShopNest — E-commerce Platform</h3>
+            </div>
+            <div class="">
+              <span class="text-[#22C55E] font-inter font-semi bold text-[14px]">Live<i
+                  class="fa-solid fa-square-arrow-up-right text-[#22C55E]"></i>
+              </span>
+              <span class=" text-[#94A3B8] font-inter font-semi bold text-[14px]">GitHub<i
+                  class="fa-solid fa-square-arrow-up-right text-[#94A3B8]"></i>
+              </span>
+            </div>
+          </div>
+          <p class="font-inter font-regular text-[15px] leading-[160%] text-[#94A3B8] pt-3.5">Full-featured online store
+            with product search & filters, cart, Stripe<br> checkout, order tracking and a powerful admin dashboard for
+            inventory &<br> analytics.</p>
+        </div>
+        <!-- 2 -->
+
+        <div class="">
+          <img src="assets/Thumbnail2.png" alt="Thumbnail2">
+          <!-- body2 -->
+          <div class="flex items-center justify-between">
+            <div class="">
+              <h3 class="font-space grotesk font-bold text-[22px] text-[#F1F5F9]">ShopNest — E-commerce Platform</h3>
+            </div>
+            <div class="">
+              <span class="text-[#22C55E] font-inter font-semi bold text-[14px]">Live<i
+                  class="fa-solid fa-square-arrow-up-right text-[#22C55E]"></i>
+              </span>
+              <span class=" text-[#94A3B8] font-inter font-semi bold text-[14px]">GitHub<i
+                  class="fa-solid fa-square-arrow-up-right text-[#94A3B8]"></i>
+              </span>
+            </div>
+          </div>
+          <p class="font-inter font-regular text-[15px] leading-[160%] text-[#94A3B8] pt-3.5">Full-featured online store
+            with
+            product search & filters, cart, Stripe<br> checkout, order tracking and a powerful admin dashboard for
+            inventory &<br>
+            analytics.</p>
+        </div>
+      </div>
+      <div class="flex items-center">
+        <div class="mr-8">
+          <img src="assets/Thumbnail3.png" alt="Thumbnail3">
+          <!-- body3 -->
+          <div class="flex items-center justify-between">
+            <div class="">
+              <h3 class="font-space grotesk font-bold text-[22px] text-[#F1F5F9]">DevConnect — Developer Network</h3>
+            </div>
+            <div class="">
+              <span class="text-[#22C55E] font-inter font-semi bold text-[14px]">Live<i
+                  class="fa-solid fa-square-arrow-up-right text-[#22C55E]"></i>
+              </span>
+              <span class=" text-[#94A3B8] font-inter font-semi bold text-[14px]">GitHub<i
+                  class="fa-solid fa-square-arrow-up-right text-[#94A3B8]"></i>
+              </span>
+            </div>
+          </div>
+          <p class="font-inter font-regular text-[15px] leading-[160%] text-[#94A3B8] pt-3.5">Social platform for
+            developers with profiles, posts, comments, likes, follow<br> system and real-time notifications powered
+            by WebSockets.</p>
+        </div>
+        <div>
+          <img src="assets/Thumbnail4.png" alt="Thumbnail4">
+          <!-- body4 -->
+          <div class="flex items-center justify-between">
+            <div class="">
+              <h3 class="font-space grotesk font-bold text-[22px] text-[#F1F5F9]">TaskFlow — Project Management SaaS
+              </h3>
+            </div>
+            <div class="">
+              <span class="text-[#22C55E] font-inter font-semi bold text-[14px]">Live<i
+                  class="fa-solid fa-square-arrow-up-right text-[#22C55E]"></i>
+              </span>
+              <span class=" text-[#94A3B8] font-inter font-semi bold text-[14px]">GitHub<i
+                  class="fa-solid fa-square-arrow-up-right text-[#94A3B8]"></i>
+              </span>
+            </div>
+          </div>
+          <p class="font-inter font-regular text-[15px] leading-[160%] text-[#94A3B8] pt-3.5">Kanban boards with drag &
+            drop, team workspaces, role-based access,<br> JWT auth and email invites. Built for speed with
+            optimistic UI updates.</p>
+        </div>
+      </div>
+    </div>
+    <!-- 2nd flex -->
+
+
+  </div>
+  </div>
+
+  </div>
+  </div>
+  <!-- Project Part End -->
+
+
+  <!--Experience Part Start  -->
+  <div class="bg-[#0A0F1C] px-30">
+    <div class="max-w-myContainer mx-auto">
+      <h6 class="font-jetbrains mono font-medium text-[14px] text-[#22C55E] tracking-[4%] pb-3.5">// experience</h6>
+      <h3 class="font-space grotesk font-bold text-[48px] text-[#F1F5F9] leading-[115%] tracking-[-2%] pb-10">Where I've
+        worked</h3>
+
+      <!-- period start -->
+      <hr class="border-[#243049]">
+      <div class="flex gap-x-8">
+        <div class="w-15%">
+          <h6 class="font-jetbrains mono font-medium text-[14px] text-[#22C55E] pt-8 pb-31.5">2024 — Present</h6>
+        </div>
+        <div class="85%">
+          <h3 class="font-space grotesk font-bold text-[22px] text-[#F1F5F9] pt-8 pb-2">Senior MERN Stack Developer</h3>
+          <h5 class="font-inter font-medium text-[15px] text-[#38BDF8] pb-2">TechNova Solutions · Remote</h5>
+          <p class="font-inter font-regular text-[15px] leading-[165%] text-[#94A3B8] pb">Leading development of a
+            multi-tenant SaaS platform serving 20k+ users. Re-architected the Node.js API with caching &
+            indexing, cutting response times by 60%. Mentoring 4 junior developers.</p>
+        </div>
+
+      </div>
+
+      <hr class="border-[#243049]">
+      <div class="flex gap-x-8">
+        <div class="w-15%">
+          <h6 class="font-jetbrains mono font-medium text-[14px] text-[#22C55E] pt-8 pb-31.5">2022 — 2024</h6>
+        </div>
+        <div class="85%">
+          <h3 class="font-space grotesk font-bold text-[22px] text-[#F1F5F9] pt-8">Full-Stack Developer</h3>
+          <h5 class="font-inter font-medium text-[15px] text-[#38BDF8] pt-2">PixelCraft Agency · Dhaka</h5>
+          <p class="font-inter font-regular text-[15px] leading-[165%] text-[#94A3B8] pb-8">Delivered 15+ client
+            projects using React, Express and MongoDB — from e-commerce stores to booking systems. Introduced
+            CI/CD with GitHub Actions and Docker.</p>
+        </div>
+
+      </div>
+
+      <hr class="border-[#243049]">
+      <div class="flex gap-x-8">
+        <div class="w-15%">
+          <h6 class="font-jetbrains mono font-medium text-[14px] text-[#22C55E] pt-8 pb-31.5">2021 — 2022</h6>
+        </div>
+        <div class="85%">
+          <h3 class="font-space grotesk font-bold text-[22px] text-[#F1F5F9] pt-8">Frontend Developer (Freelance)</h3>
+          <h5 class="font-inter font-medium text-[15px] text-[#38BDF8] pb-2">Upwork & Fiverr</h5>
+          <p class="font-inter font-regular text-[15px] leading-[165%] text-[#94A3B8] pb-8">Built responsive landing
+            pages and React dashboards for international clients, maintaining a 5.0★ rating with 100% job
+            success.</p>
+        </div>
+
+      </div>
+      <hr class="border-[#243049]">
+      <!-- period  end-->
+
+
+    </div>
+  </div>
+
+  <!-- Experience Part End -->
+
+  <!-- Testimonials Part Start -->
+  <div class="bg-[#0A0F1C] px-30 pt-25">
+    <div class="max-w-myContainer mx-auto">
+      <h6 class="font-jetbrains mono font-medium text-[14px] tracking-[4%] text-[#22C55E] pt-3.5">// testimonials</h6>
+      <h3 class="font-space grotesk font-bold text-[48px] leading-[115%] tracking-[-2%] text-[#F1F5F9] pb-12">What
+        clients say</h3>
+
+      <!-- Testimonial Row Start -->
+      <div class="flex items-center gap-x-6">
+
+        <!-- 1st row -->
+        <div class="bg-[#111827] border border-[#243049] rounded-[20px] p-8">
+          <div class="">
+            <img src="assets/star.png" alt="star">
+            <p class="text-[#F1F5F9] font-inter font-regular text-[17px] leading-[165%] pt-8 pb-8">“Al-Amin delivered
+              our
+              MERN app<br> ahead of schedule. Clean code, great<br> communication and a real eye for UX.”</p>
+            <div class="flex items-center gap-3">
+              <div class="h-11 w-11 flex justify-center items-center bg-[#1A2235] font-inter font-semi bold text-[14px] text-[#22C55E] border-2 border-[#000000]/50 rounded-full hover:border-[#22C55E] transition-all duration-300">
+                  SJ
+              </div>
+              <div>
+                <h4 class="font-inter font-semi bold text-[15px] text-[#F1F5F9] pt-1">Sarah Johnson</h4>
+                <h5 class="font-inter font-regular text-[13px] text-[#94A3B8] pt-0.5">Founder, BrightCart</h5>
+              </div>
+
+            </div>
+
+            <!--Testimonial Row End  -->
+          </div>
+        </div>
+
+        <!-- 2nd row -->
+        <div class="bg-[#111827] border border-[#243049] rounded-[20px] p-8">
+          <div class="">
+            <img src="assets/star.png" alt="star">
+            <p class="text-[#F1F5F9] font-inter font-regular text-[17px] leading-[165%] pt-8 pb-8">“Al-Amin delivered
+              our
+              MERN app<br> ahead of schedule. Clean code, great<br> communication and a real eye for UX.”</p>
+            <div class="flex items-center gap-3">
+              <div class="">
+                <h6
+                  class="p-3 bg-[#1A2235] font-inter font-semi bold text-[14px] text-[#22C55E] border-2 border-[#000000]/50 rounded-full hover:border-[#22C55E] transition-all duration-300">
+                  SJ</h6>
+              </div>
+              <div>
+                <h4 class="font-inter font-semi bold text-[15px] text-[#F1F5F9] pt-1">Sarah Johnson</h4>
+                <h5 class="font-inter font-regular text-[13px] text-[#94A3B8] pt-0.5">Founder, BrightCart</h5>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- 3rd row -->
+        <div class="bg-[#111827] border border-[#243049] rounded-[20px] p-8">
+          <div class="">
+            <img src="assets/star.png" alt="star">
+            <p class="text-[#F1F5F9] font-inter font-regular text-[17px] leading-[165%] pt-8 pb-8">“From idea to
+              deployment, he handled<br> everything. Our dashboard is fast,<br> beautiful and easy to maintain.”</p>
+            <div class="flex items-center gap-3">
+              <div class="">
+                <h6
+                  class="p-3 bg-[#1A2235] font-inter font-semi bold text-[14px] text-[#22C55E] border-2 border-[#000000]/50 rounded-full hover:border-[#22C55E] transition-all duration-300">
+                  NR
+                </h6>
+              </div>
+              <div>
+                <h4 class="font-inter font-semi bold text-[15px] text-[#F1F5F9] pt-1">Nadia Rahman</h4>
+                <h5 class="font-inter font-regular text-[13px] text-[#94A3B8] pt-0.5">Product Lead, Nexa</h5>
+              </div>
+
+            </div>
+
+            <!--Testimonial Row End  -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- Testimonials Part End -->
+
+  <!-- Contact Part Start -->
+  <div class="bg-[#0A0F1C] pt-15 pb-30">
+    <div
+      class="max-w-myContainer mx-auto bg-linear-to-tl from-[#111827] from-0% to-[#0D3324] to-100% border border-[#243049] rounded-[28px] p-16">
+
+      <div class="flex items-center">
+        <!-- left Side Start -->
+        <div class="w-1/2">
+          <h6 class="font-jetbrain mono font-medium text-[14px] tracking-[4%] text-[#22C55E] pb-6">// get in touch
+          </h6>
+          <h2 class="font-space grotesk font-bold text-[44px] leading-[115%] tracking-[2%] text-[#F1F5F9] pb-6">Have
+            a project in mind? Let's<br> build it together.</h2>
+          <p class="font-inter font-regular text-[17px] leading-[165%] text-[#94A3B8] pb-6">I'm currently open to
+            freelance projects and full-time<br> opportunities. Drop a message and I'll get back within<br> 24
+            hours.</p>
+
+          <div class="flex items-center gap-[9.5px]">
+            <i class="fa-solid fa-envelope text-[#22C55E] py-2.5 px-2.5 bg-[#000000]/12 rounded-[10px]"></i>
+            <h6 class="font-inter font-medium text-[16px] text-[#F1F5F9] ">hello@alamin.dev</h6>
+          </div>
+          <div class="flex text-item gap-[9.5px]">
+            <i class="fa-solid fa-location-dot text-[#22C55E] py-2.5 px-2.5 bg-[#000000]/12 rounded-[10px]"></i>
+            <h6 class="font-inter font-medium text-[16px] text-[#F1F5F9]">
+              Dhaka, Bangladesh · Open to remote </h6>
+
+          </div>
+
+
+        </div>
+        <!-- left Side End -->
+
+        <!-- right side start -->
+        <div class="bg-[#000000]/70 border border-[#243049] rounded-[20px] p-8">
+          <!-- flex start-->
+          <div class="flex items-center gap-4">
+            <div class="">
+              <h6 class="font inter font-medium text-[14px] text-[#243049] pb-2 ">Your Name</h6>
+              <input type="text" placeholder="John Doe"
+                class="py-3.5 pl-4 pr-30.75 bg-[#1A2235] border border-[#243049] text-[#94A3B8] text-[15px] font-inter font-regular rounded-[10px]">
+            </div>
+            <div class="">
+              <h6 class="font inter font-medium text-[14px] text-[#243049] pb-2">Your Email</h6>
+              <input type="email" placeholder="Your Email"
+                class="py-3.5 pl-4 pr-18.5 bg-[#1A2235] border border-[#243049] text-[#94A3B8] text-[15px] font-inter font-regular rounded-[10px]">
+            </div>
+
+          </div>
+          <!-- flex end -->
+          <h6 class="font inter font-medium text-[14px] text-[#243049] pt-4.5 pb-2">Subject</h6>
+          <input type="" placeholder="Project inquiry"
+            class="py-3.5 pl-4 pr-78.25 bg-[#1A2235] border border-[#243049] text-[#94A3B8] text-[15px] font-inter font-regular rounded-[10px]">
+          <h6 class="font inter font-medium text-[14px] text-[#243049] pt-4.5 pb-2">Message</h6>
+          <textarea
+            class="py-3.5 pl-4 pr-54.5 bg-[#1A2235] border border-[#243049] text-[#94A3B8] text-[15px] font-inter font-regular rounded-[10px]">Tell me about your project...</textarea>
+          <!-- button -->
+          <div class="items-center pt-8">
+            <a
+              class="inline-block bg-[#22C55E] py-3.5 pl-[151.5px] pr-[175.5px] rounded-[10px] font-inter font-semi bold text-[15px] text-[#05130A] ">Send
+              Message<i class="fa-solid fa-arrow-right-long text-[#05130A]"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- right side end-->
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Part End -->
+
+  <!-- Footer Part Start -->
+  <div class="bg-[#0A0F1C] border-t border-[#243049] pt-30">
+    <div class="max-w-myContainer mx-auto">
+      <div class="flex items-center justify-center gap-x-56">
+        <div class="">
+          <img src="assets/logo.png" alt="logo">
+        </div>
+
+        <div class="">
+          <p class="font-inter font-regular text-[14px] text-[#94A3B8]">© 2026 <span class="text-[#22C55E]">AKHI
+              ALAM</span>. Built with React, Node.js
+            & lots of ☕</p>
+        </div>
+
+        <div class="">
+          <ul class="flex items-center gap-7 font-inter font-medium text-[14px] text-[#94A3B8]">
+            <li><a>GitHub</a></li>
+            <li><a>LinkedIn</a></li>
+            <li><a>Twitter</a></li>
+            <li><a>Resume</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- Footer Part End -->
+
+</body>
+
+</html>
