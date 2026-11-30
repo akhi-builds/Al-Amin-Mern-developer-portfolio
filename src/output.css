@@ -8,6 +8,11 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-amber-300: oklch(87.9% 0.169 91.605);
+    --color-amber-700: oklch(55.5% 0.163 48.998);
+    --color-emerald-300: oklch(84.5% 0.143 164.978);
+    --color-teal-400: oklch(77.7% 0.152 181.912);
+    --color-violet-900: oklch(38% 0.189 293.745);
     --color-white: #fff;
     --spacing: 0.25rem;
     --font-weight-medium: 500;
@@ -610,6 +615,9 @@
   .pt-8 {
     padding-top: calc(var(--spacing) * 8);
   }
+  .pt-10 {
+    padding-top: calc(var(--spacing) * 10);
+  }
   .pt-14 {
     padding-top: calc(var(--spacing) * 14);
   }
@@ -627,6 +635,9 @@
   }
   .pt-38 {
     padding-top: calc(var(--spacing) * 38);
+  }
+  .pt-38\.5 {
+    padding-top: calc(var(--spacing) * 38.5);
   }
   .pt-38\.25 {
     padding-top: calc(var(--spacing) * 38.25);
@@ -981,6 +992,10 @@
     border-color: #243049;
   }
   @media (hover: hover) {
+    .hover\:border:hover {
+      border-style: var(--tw-border-style);
+      border-width: 1px;
+    }
     .hover\:border-2:hover {
       border-style: var(--tw-border-style);
       border-width: 2px;
@@ -997,8 +1012,23 @@
     .hover\:bg-\[\#\]:hover {
       background-color: #;
     }
+    .hover\:bg-amber-300:hover {
+      background-color: var(--color-amber-300);
+    }
+    .hover\:bg-amber-700:hover {
+      background-color: var(--color-amber-700);
+    }
+    .hover\:bg-emerald-300:hover {
+      background-color: var(--color-emerald-300);
+    }
+    .hover\:bg-teal-400:hover {
+      background-color: var(--color-teal-400);
+    }
     .hover\:bg-transparent:hover {
       background-color: transparent;
+    }
+    .hover\:bg-violet-900:hover {
+      background-color: var(--color-violet-900);
     }
     .hover\:text-white:hover {
       color: var(--color-white);
